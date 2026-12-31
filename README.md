@@ -77,7 +77,7 @@ records the reward of every round.
 |---|---|---|
 | 1, 2 | Two papers on a computable grain of truth | [computable-grain-of-truth](https://github.com/jackylee0503/computable-grain-of-truth) |
 | 3 | An opponent who reads your probabilities forces exact mixing | this repository |
-| 4 | One sample makes Bayesian play as hard as weak Kőnig's lemma | not public yet |
+| 4 | One sample makes Bayesian play as hard as weak Kőnig's lemma | [one-sample-makes-bayesian-play-as-hard-as-wkl](https://github.com/jackylee0503/one-sample-makes-bayesian-play-as-hard-as-wkl) |
 | 5 | In preparation | not public yet |
 
 An earlier version of Paper 3 had the title *What does reflective Bayesian play force?* Its code is in
